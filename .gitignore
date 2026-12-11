@@ -1,1 +1,2 @@
 pipelines/ingestion_pipeline/stepright-ingestion-pipeline.dbpipeline.json
+pipelines/transformation_pipeline/stepright-transformation-pipeline.dbpipeline.json
