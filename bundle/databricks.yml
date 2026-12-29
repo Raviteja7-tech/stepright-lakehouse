@@ -42,7 +42,7 @@ targets:
 
   prod:
     workspace:
-      host: 
+      host: https://dbc-6d565143-8f39.cloud.databricks.com/
     variables:
       stepright_catalog: prod
-      stepright_warehouse_id:
+      stepright_warehouse_id: 281d148149117075
