@@ -1,8 +1,8 @@
 name: CI
  
 # Push to main, and workflow_dispatch for manual/demo runs — this is a
-# course project, not a team repo with PRs, so push-to-main is the
-# natural trigger. Manual dispatch kept too, useful for recording.
+# course project, not a team repo with PRs, so push-to-main is the natural trigger.
+# Manual dispatch kept too, useful for recording.
 on:
   #push:
     #branches: [main]
